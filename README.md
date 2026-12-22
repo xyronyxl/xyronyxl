@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,50:1F6FEB,100:58A6FF&height=180&section=header&text=Akhmad%20Hendri%20Yani&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&customBg=https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1200&auto=format&fit=crop" alt="Akhmad Hendri Yani" />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=40&duration=4000&pause=10000&color=FFFFFF&background=00000000&center=true&vCenter=true&repeat=false&width=680&height=65&lines=Akhmad+Hendri+Yani" alt="Akhmad Hendri Yani" />
 
-<br />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=DevOps;Network+Engineering;Database+Administration;Cyber+Security;IT+Helpdesk" alt="Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=1800&pause=700&color=38BDF8&background=00000000&center=true&vCenter=true&repeat=true&width=720&height=44&lines=%E2%9A%99%EF%B8%8F+Development+%26+Operations;%F0%9F%8C%90+Network+Engineering;%F0%9F%97%84%EF%B8%8F+Database+Administration;%F0%9F%9B%A1%EF%B8%8F+Cyber+Security;%F0%9F%92%BB+IT+Helpdesk" alt="Roles" />
 
 <br />
 
@@ -100,3 +98,7 @@ For infrastructure collaboration, technical discussions, or updates regarding **
 </div>
 
 <br />
+
+<div align="center">
+  <sub>© 2026 <b>xyronyxl</b> · Clean systems, minimal noise.</sub>
+</div>
