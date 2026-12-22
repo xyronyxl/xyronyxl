@@ -1,120 +1,67 @@
 <div align="center">
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&pause=1000&color=FFFFFF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+xyronyxl;Sysadmin;Software+Engineer;Network+Engineer;DevSecOps+%26+Cloud">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=40&pause=1000&color=FFFFFF&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+xyronyxl;Sysadmin;Software+Engineer;Network+Engineer;DevSecOps+%26+Cloud" alt="Hi, I'm xyronyxl" />
-</a>
+# xyronyxl
 
-**Sysadmin · Software Engineer · Network Engineer · DevSecOps & Cloud**
-
-<a href="https://github.com/xyronyxl"><img src="https://img.shields.io/badge/GitHub-xyronyxl-203a43?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://discord.gg/TMAJXckUDT"><img src="https://img.shields.io/badge/Discord-Join%20Server-2c5364?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://youtube.com/@thiszaxk?si=DdUXo8EelXG4zf3a"><img src="https://img.shields.io/badge/YouTube-thiszaxk-0f2027?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=xyronyxl&label=Profile%20Views&color=2c5364&style=for-the-badge" alt="Profile Views" />
-
-</div>
-
-<div align="center">
-
-**About Me**
-
-</div>
-
-<img align="right" src="https://api.iconify.design/mdi/server-network.svg?color=%232c5364" width="100" alt="Server Network" />
-
-- Working across **systems, software, networks, security, and cloud**
-- Focused on **DevSecOps** and building secure, automated pipelines
-- Deploying and maintaining infrastructure in the cloud
-- Building **Elysium Vintage Roleplay**, a classic text-based SA:MP server
-- Based in Indonesia
-
-<br clear="right" />
-
-<div align="center">
-
-<img src="https://api.iconify.design/mdi/loading.svg?color=%232c5364&width=20" width="20" alt="Loading accent" />
-
-</div>
-
-<div align="center">
-
-**Tech Stack**
-
-</div>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,lua,bash,py,html,css,js,ts,react,nodejs,linux,docker,kubernetes,nginx,cloudflare,git,github,vscode&theme=dark" alt="Tech Stack" />
-
-<img src="https://img.shields.io/badge/Pawn-203a43?style=for-the-badge&logo=codeforces&logoColor=white" alt="Pawn" />
-<img src="https://img.shields.io/badge/SA%3AMP-2c5364?style=for-the-badge&logo=gamepad&logoColor=white" alt="SA:MP" />
-
-</div>
-
-<div align="center">
-
-**Featured Project**
-
-</div>
-
-<div align="center">
-
-**Elysium Vintage Roleplay**
-
-**Classic SA:MP Server — Text Based**
-
-A vintage-style roleplay server built on SA:MP, focused on text-based interactions and classic roleplay immersion.
-
-<a href="https://discord.gg/TMAJXckUDT"><img src="https://img.shields.io/badge/Discord-Join%20Server-2c5364?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord server" /></a>
-<a href="https://youtube.com/@thiszaxk?si=DdUXo8EelXG4zf3a"><img src="https://img.shields.io/badge/YouTube-Watch-0f2027?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
-
-</div>
-
-<div align="center">
-
-**GitHub Stats**
-
-</div>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xyronyxl&show_icons=true&hide_border=true&bg_color=0f2027&title_color=ffffff&icon_color=2c5364&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xyronyxl&layout=compact&hide_border=true&bg_color=0f2027&title_color=ffffff&icon_color=2c5364&text_color=c9d1d9" alt="Top Languages" />
+**DevOps · Network · DBA · Cyber Security · IT Helpdesk**
 
 <br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=xyronyxl&hide_border=true&background=0f2027&stroke=2c5364&ring=2c5364&fire=2c5364&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=c9d1d9&bg_color=0f2027&title_color=ffffff&icon_color=2c5364&text_color=c9d1d9" alt="GitHub Streak" />
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/TMAJXckUDT)
+[![GitHub](https://img.shields.io/badge/GitHub-xyronyxl-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xyronyxl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhmad-hendri-yani-a5a153381)
+
+<br />
+
+*Focused on Linux infrastructure, database operations, network reliability, and clean automation.*
 
 </div>
 
+---
+
+### About Me
+
+* **Role Focus:** DevOps, Network Engineering, Database Administration (MySQL/MariaDB), Cyber Security, and IT Helpdesk.
+* **Current Project:** Founder & Developer of **Elysium Vintage Roleplay** (`open.mp`, Linux, MySQL, Pawn).
+* **Approach:** Minimalist setups, structured SDLC workflows, clean repository governance, and reliable uptime over flashy bloat.
+
+---
+
+### Tech Stack & Tools
+
 <div align="center">
-
-**Brick Breaker**
-
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,cloudflare,mysql,nodejs,js,bash,git,github,githubactions,vscode,discord&theme=dark&perline=7" alt="Tech Stack" />
 </div>
 
+<br />
+
+| Domain | Stack |
+| :--- | :--- |
+| **Infrastructure** | Linux (Ubuntu), Windows Server RDP, Nginx, Cloudflare DNS, Pterodactyl |
+| **Database** | MySQL, MariaDB, phpMyAdmin, Backup & Tuning |
+| **Automation & Dev** | Node.js, JavaScript, Bash, Pawn (`open.mp`), GitHub Actions |
+| **Security & Ops** | Branch Protection, `CODEOWNERS`, Least-Privilege Access, Troubleshooting |
+
+---
+
+### Featured Project
+
+**Elysium Vintage Roleplay** — *Founder & Lead Developer*
+* Status: `Under Maintenance`
+* Custom multiplayer roleplay environment built on the **open.mp** framework with modular Pawn systems, MySQL persistence, and Linux VPS infrastructure.
+* Public connection details are kept private during maintenance. Updates are posted on Discord.
+
+---
+
+### Connect on Discord
+
 <div align="center">
-
-<img src="./assets/brick-breaker.svg" alt="Brick Breaker" />
-
+  <a href="https://discord.gg/TMAJXckUDT">
+    <img src="https://img.shields.io/badge/Elysium%20Vintage%20RP-Discord%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" />
+  </a>
 </div>
 
-<div align="center">
-
-### **Connect**
-
-</div>
+<br />
 
 <div align="center">
-
-<a href="https://github.com/xyronyxl"><img src="https://img.shields.io/badge/GitHub-203a43?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://discord.gg/TMAJXckUDT"><img src="https://img.shields.io/badge/Discord-2c5364?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://youtube.com/@thiszaxk?si=DdUXo8EelXG4zf3a"><img src="https://img.shields.io/badge/YouTube-0f2027?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-
-</div>
-
-<div align="center">
-
-<sub>Thanks for stopping by — built with consistency, not shortcuts.</sub>
-
+  <sub>© 2026 <b>xyronyxl</b> · Clean systems, minimal noise.</sub>
 </div>
