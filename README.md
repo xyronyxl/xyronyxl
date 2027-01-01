@@ -54,15 +54,15 @@ Currently leading engineering and operations for **Elysium Vintage Roleplay** as
 <div align="left">
   <img src="https://cdn.discordapp.com/icons/1558321449083732070/0d26ca9487c5fa324537800071c8759c.webp?size=1024" width="60" height="60" align="left" alt="Elysium Vintage Roleplay" />
   &nbsp;&nbsp;<b>Elysium Vintage Roleplay</b> — <i>Founder & Lead Developer</i><br />
-  &nbsp;&nbsp;<a href="https://discord.gg/TMAJXckUDT"><img src="https://img.shields.io/badge/STATUS-UNDER%20MAINTENANCE-E0A800?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" /></a>
+  &nbsp;&nbsp;<a href="https://discord.gg/TMAJXckUDT"><img src="https://img.shields.io/badge/STATUS-ONLINE%20%26%20RUNNING-10B981?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" /></a>
 </div>
 <br clear="left" />
 
 A custom multiplayer roleplay environment engineered for long-term maintainability and stable performance.
 
-* **Current Phase:** Active maintenance, subsystem refactoring, and pre-launch stability checks.
+* **Current Phase:** Live in production—active operations, continuous monitoring, and rolling feature updates.
 * **Engineering Scope:** End-to-end SDLC, server migration, modular scripting, relational database management, and security hardening.
-* **Access Policy:** Public connection addresses remain private during the maintenance window. Official announcements and patch updates are published exclusively through Discord.
+* **Server Access:** Live and open to the public at `play.elysiumvintage.my.id:7777`. Official announcements and patch updates are published through Discord.
 
 ---
 
@@ -100,5 +100,5 @@ For infrastructure collaboration, technical discussions, or updates regarding **
 <br />
 
 <div align="center">
-  <sub>© 2026 <b>xyronyxl</b> · Clean systems, minimal noise.</sub>
+  <sub>© 2027 <b>xyronyxl</b> · Clean systems, minimal noise.</sub>
 </div>
